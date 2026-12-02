@@ -1,6 +1,6 @@
 /* ==========================================================================
    PLANTILLA GLOBAL DE MARCAS Y SOLUCIONES - LOGICBUS
-   Archivo sugerido: libreria/plantilla-marcas.css
+   
    Cubre: Hero Video/Media, KPIs, Productos, Filtros, Industrias (2 vistas),
           Casos/Etapas, Tablas Comparativas, Descargas, Blog, Pipeline y Odoo
    ========================================================================== */
@@ -1456,9 +1456,88 @@ table.st-tech td:nth-child(2) {
     border: 0;
     display: block;
 }
+/* ==========================================
+   14. FAQS, PASOS NUMERADOS Y BADGES AUXILIARES
+   ========================================== */
+.st-faq-heading {
+    margin-top: 0 !important;
+    margin-bottom: 40px;
+}
+
+.st-faq-btn,
+#accordionFAQs .card-header a {
+    color: var(--lb-primary, #22527A) !important;
+    font-weight: 700;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none !important;
+}
+
+.st-faq-btn i,
+#accordionFAQs .card-header a i {
+    transition: transform 0.25s ease;
+}
+
+.st-faq-btn[aria-expanded="true"] i,
+#accordionFAQs .card-header a[aria-expanded="true"] i {
+    transform: rotate(180deg);
+}
+
+/* Pasos numerados flotantes (1 al 4) */
+.float-step-num {
+    top: -20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: var(--lb-accent, #ff7e00);
+    color: #ffffff;
+    border-radius: 50%;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.st-step-title {
+    color: var(--lb-primary, #22527A);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.st-step-text {
+    font-size: 0.9rem;
+}
+
+/* Píldoras de integraciones, normas o seguridad */
+.st-sec-badges {
+    gap: 12px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.st-sec-pill {
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: 0.9rem;
+    padding: 8px 18px;
+}
+
+.st-sec-note {
+    max-width: 800px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+/* Fondos degradados de respaldo para tarjetas de industria (.app-card) */
+.app-bg-1 { background: linear-gradient(150deg, #22527A, #3a7aa3); }
+.app-bg-2 { background: linear-gradient(150deg, #183c5c, #22527A); }
+.app-bg-3 { background: linear-gradient(150deg, #2b4a63, #5b7f99); }
+.app-bg-4 { background: linear-gradient(150deg, #22527A, #ff7e00); }
+.app-bg-5 { background: linear-gradient(150deg, #0f2942, #3d7ea6); }
 
 /* ==========================================
-   14. ANIMACIONES Y AJUSTES MÓVILES GLOBALES
+   15. ANIMACIONES Y AJUSTES MÓVILES GLOBALES
    ========================================== */
 @keyframes stTravel {
     0% { left: 0; opacity: 0; }
@@ -1552,16 +1631,5 @@ table.st-tech td:nth-child(2) {
     .float-step-num {
         left: 50% !important;
         transform: translateX(-50%) !important;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .st-vn *,
-    .st-va u,
-    .st-art2 .ln,
-    .st-art2 .tk,
-    .st-art2 .needle {
-        animation: none !important;
-        stroke-dashoffset: 0 !important;
     }
 }

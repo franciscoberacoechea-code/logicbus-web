@@ -12,7 +12,7 @@ include("libreria/libreria.php");
     <title>FATEK México PLCs | Marca Exclusiva Logicbus</title>
     
     <meta name="description" content="FATEK Automation Corp. Fue establecida en 1992 en Taiwán por un grupo de ingenieros dedicados al diseño y desarrollo de PLC, HMI, SCADA, etc. Logicbus">
-    <meta name="keywords" content="Logicbus, Fatek, PLC, HMI, Mexico, Guadalajara, Argentina, Chile, Brasil, LabView, Automatizacion, Seguridad, Consultoria, Integracion, Proyecto, Radio Frecuencia, Cubos, Analisis, Datos, Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Distrito Federal, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Estado de Mexico, Michoacan, Morelos, Nayarit, Nuevo Leon, Oaxaca, Puebla, Queretaro, Quintana Roo, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatan, Zacatecas, Measurement, Fatek, Unidades Básicas, Unidades Avanzadas, PLC Serie FBs, SCADA">
+    <meta name="keywords" content="Logicbus, Fatek, PLC, HMI, Mexico, Guadalajara, Argentina, Chile, Brasil, LabView, Automatizacion, Seguridad, Consultoria, Integracion, Proyecto, Radio Frecuencia, Cubos, Analisis, Datos, Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Distrito Federal, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Estado de Mexico, Michoacan, Morelos, Nayarit, Nuevo Leon, Oaxaca, Puebla, Queretaro, Quintana Roo, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatan, Zacatecas, Measurement, Fatek, Unidades Básicas, Unidades Avanzadas, PLC Serie FBs, SCADA, PLC Serie M">
     <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>" />
 
     <!--- Estilos Necesarios-->
@@ -32,6 +32,20 @@ include("libreria/libreria.php");
         /* Ocultar barra lateral */
         #leftBar {
             display: none;
+        }
+
+        /* Ajuste uniforme para portadas de catálogos */
+        .catalog-wrap .catalog-item img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: contain;
+        }
+
+        .catalog-wrap .catalog-item img.crop-right {
+            object-fit: cover;
+            object-position: right center;
+            border-radius: 4px;
         }
 
         .video-container {
@@ -167,6 +181,12 @@ include("libreria/libreria.php");
             <a class="btn-circle mt-auto mx-auto" href="https://tienda.logicbus.com.mx/automatizacion-y-control-de-procesos-plc-fatek-plc-serie-b1-b1z" target="_blank">Ver modelos</a>
         </div>
         <div class="product-card">
+            <img loading="lazy" src="https://www.logicbus.com.mx/imagenes/imagenes/fatek/M-Series-Logo-MX.webp" alt="PLC Serie M">
+            <h4>PLC Serie M</h4>
+            <p class="small text-muted text-justify flex-grow-1">PLCs expandibles de alto rendimiento diseñados para automatización avanzada, control de movimiento y aplicaciones exigentes.</p>
+            <a class="btn-circle mt-auto mx-auto" href="https://tienda.logicbus.com.mx/PLC-Expandible-serie-M_c_7928.html" target="_blank">Ver modelos</a>
+        </div>
+        <div class="product-card">
             <img loading="lazy" src="https://www.logicbus.com.mx/imagenes/imagenes/fatek/HMIs.webp" alt="HMI Series P">
             <h4>HMI Series P</h4>
             <p class="small text-muted text-justify flex-grow-1">Con acabado en negro mate, las HMI P2 y P5 son compatibles con todos los PLC principales del mercado y muy fáciles de usar.</p>
@@ -215,6 +235,11 @@ include("libreria/libreria.php");
             <span class="pdf-badge">PDF Digital</span>
             <img loading="lazy" src="https://www.logicbus.com.mx/pdf/29/p5-series-human-machine-interface.webp" alt="Catálogo P5 HMI">
             <h4>Catálogo HMI Serie P5</h4>
+        </a>
+        <a href="pdf/catalog-fatek.pdf" target="_blank" class="catalog-item">
+            <span class="pdf-badge">PDF Digital</span>
+            <img loading="lazy" src="https://www.logicbus.com.mx/pdf/catalog-fatek.webp" alt="Catálogo PLC Serie M" class="crop-right">
+            <h4>Catálogo PLC Serie M</h4>
         </a>
     </div>
 

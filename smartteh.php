@@ -267,11 +267,11 @@ include("libreria/libreria.php");
     <?php echo isset($var_body) ? $var_body : ''; ?>
     <?php if (file_exists("libreria/header.view.php")) require("libreria/header.view.php"); ?>
 
+
     <!-- Breadcrumb -->
     <nav class="container mt-4 mb-3" aria-label="breadcrumb">
         <ol class="breadcrumb breadcrumb-transparent">
-            <li class="breadcrumb-item"><a href="productos" class="blue link-orange">Productos</a></li>
-            <li class="breadcrumb-item"><a href="automatizacion-control-procesos" class="blue link-orange">Automatización y Control de Procesos</a></li>
+            <li class="breadcrumb-item"><a href="https://www.logicbus.com.mx/marcas-logicbus" class="blue link-orange">Marcas</a></li>
             <li class="breadcrumb-item active" aria-current="page">Smartteh</li>
         </ol>
     </nav>

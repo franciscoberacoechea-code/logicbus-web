@@ -34,18 +34,12 @@ include("libreria/libreria.php");
                     {
                         "@type": "ListItem",
                         "position": 1,
-                        "name": "Productos",
-                        "item": "https://www.logicbus.com.mx/productos"
+                        "name": "Marcas",
+                        "item": "https://www.logicbus.com.mx/marcas-logicbus"
                     },
                     {
                         "@type": "ListItem",
                         "position": 2,
-                        "name": "Adquisición de Datos DAQ",
-                        "item": "https://www.logicbus.com.mx/adquisicion-y-registro-de-datos-daq"
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 3,
                         "name": "MadgeTech",
                         "item": "https://www.logicbus.com.mx/madgetech"
                     }
@@ -92,8 +86,7 @@ include("libreria/libreria.php");
     <!-- Breadcrumb -->
     <nav class="container mt-4 mb-3" aria-label="breadcrumb">
         <ol class="breadcrumb breadcrumb-transparent">
-            <li class="breadcrumb-item"><a href="productos" class="blue link-orange">Productos</a></li>
-            <li class="breadcrumb-item"><a href="adquisicion-y-registro-de-datos-daq" class="blue link-orange">Adquisición de Datos DAQ</a></li>
+            <li class="breadcrumb-item"><a href="https://www.logicbus.com.mx/marcas-logicbus" class="blue link-orange">Marcas</a></li>
             <li class="breadcrumb-item active" aria-current="page">MadgeTech</li>
         </ol>
     </nav>
@@ -1264,6 +1257,24 @@ include("libreria/libreria.php");
                     <small>Brochure · PDF</small>
                 </a>
 
+                <a href="https://www.logicbus.com.mx/pdf/catalogos/Warehouse-Mapping-Brochure.pdf" class="st-dl-card" target="_blank" rel="noopener noreferrer">
+                    <div class="product-img-box">
+                        <span>Mapeo de almacenes</span>
+                        <img loading="lazy" src="https://www.logicbus.com.mx/pdf/catalogos/Warehouse-Mapping-Brochure.webp" alt="Brochure MadgeTech para mapeo térmico de almacenes" width="240" height="185" onerror="this.setAttribute('data-miss','1');this.previousElementSibling.style.display='block';">
+                    </div>
+                    <strong>Mapeo de almacenes</strong>
+                    <small>Brochure · PDF</small>
+                </a>
+
+                <a href="https://www.logicbus.com.mx/pdf/catalogos/Medical-&-Pharmaceutical-Brochure.pdf" class="st-dl-card" target="_blank" rel="noopener noreferrer">
+                    <div class="product-img-box">
+                        <span>Médica y farmacéutica</span>
+                        <img loading="lazy" src="https://tienda.logicbus.com.mx/assets/PDF/Logicbus-Medical-&-Pharmaceutical-Brochure.jpg" alt="Brochure MadgeTech para la industria médica y farmacéutica" width="240" height="185" onerror="this.setAttribute('data-miss','1');this.previousElementSibling.style.display='block';">
+                    </div>
+                    <strong>Médica y farmacéutica</strong>
+                    <small>Brochure · PDF</small>
+                </a>
+
                 <a href="https://www.logicbus.com.mx/pdf/catalogos/art-museum-br.pdf" class="st-dl-card" target="_blank" rel="noopener noreferrer">
                     <div class="product-img-box">
                         <span>Museos y arte</span>
@@ -1904,7 +1915,7 @@ include("libreria/libreria.php");
             'use strict';
 
             /* ==========================================
-               1. FILTRADO DE LÍNEA DE PRODUCTOS
+1. FILTRADO DE LÍNEA DE PRODUCTOS
                ========================================== */
             var tech = 'todos';
             var mag = 'todos';
@@ -1993,7 +2004,7 @@ include("libreria/libreria.php");
             }
 
             /* ==========================================
-               2. PESTAÑAS DE APLICACIONES POR INDUSTRIA
+2. PESTAÑAS DE APLICACIONES POR INDUSTRIA
                ========================================== */
             var appBtns = Array.prototype.slice.call(document.querySelectorAll('#stApps .st-chip'));
             var appPanels = Array.prototype.slice.call(document.querySelectorAll('.st-app'));
@@ -2013,7 +2024,7 @@ include("libreria/libreria.php");
             });
 
             /* ==========================================
-               3. FILTRADO Y PAGINACIÓN DEL BLOG
+3. FILTRADO Y PAGINACIÓN DEL BLOG
                ========================================== */
             var cat = 'Todos';
             var page = 1;

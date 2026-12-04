@@ -237,9 +237,8 @@ include("libreria/libreria.php");
 
     <!-- Banner Hero (Espacio listo para colocar la URL del video de fondo MP4) -->
     <section class="banner-container mb-0 st-banner" aria-label="Presentación Applied Motion Products">
-        <!-- PEGAR AQUÍ EL LINK DEL VIDEO MP4 EN src="" (y opcionalmente poster="" en la etiqueta <video>) -->
         <video class="st-banner-video" autoplay muted loop playsinline preload="metadata">
-            <source src="" type="video/mp4">
+            <source src="https://www.logicbus.com.mx/assets/videos/applied-banner.mp4" type="video/mp4">
         </video>
         <div class="st-banner-fade"></div>
         <div class="st-banner-inner">

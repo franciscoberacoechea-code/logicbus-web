@@ -881,7 +881,7 @@ include("libreria/libreria.php");
             <article class="product-card">
                 <div class="product-img-box">
                     <span>Display portátil</span>
-                    <img loading="lazy" decoding="async" src="https://tienda.logicbus.com.mx/assets/images/categorias/sensors/portable_display.jpg" alt="Display portátil FUTEK IHH500" width="260" height="190" onerror="this.setAttribute('data-miss','1');this.previousElementSibling.style.display='block';">
+                    <img loading="lazy" decoding="async" src="https://tienda.logicbus.com.mx/assets/images/36/fsh04438.jpg" alt="Display portátil FUTEK IHH500" width="260" height="190" onerror="this.setAttribute('data-miss','1');this.previousElementSibling.style.display='block';">
                 </div>
                 <div class="tags-container">
                     <span class="tag-badge">Instrumentación</span>

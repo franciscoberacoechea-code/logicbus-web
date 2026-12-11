@@ -197,7 +197,7 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
     <?php echo $flickity_css; ?>
 
     <link rel="stylesheet" href="libreria/css/style.css">
-    <link rel="stylesheet" href="libreria/font-awesome-4.0.3/css/font-awesome.min.css">
+    <link rel="stylesheet" href="libreria/fonts/font-awesome.min.css">
 
     <?php echo $google_analytics; ?>
     <?php echo $var_headers; ?>
@@ -205,19 +205,31 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
 
 
 <body>
+	
+    <!-- POP-UP BANNER (OCULTO)
+    <div id="bannerPopup" class="popup-overlay">
+        <div class="popup-box">
+            <button id="closePopup" class="popup-close" aria-label="Cerrar">&times;</button>
 
-<!-- Ocultar pestaña agenda
-<div class="agenda-trigger" onclick="openSecureAgenda()">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-        <line x1="16" y1="2" x2="16" y2="6"></line>
-        <line x1="8" y1="2" x2="8" y2="6"></line>
-        <line x1="3" y1="10" x2="21" y2="10"></line>
-    </svg>
-    <span>Agendar cita</span>
-</div>
--->
+            <div class="card-video">
+                <a href="https://www.logicbus.com.mx/contacto">
+                    <img src="./images/banner/Precaucion.png" alt="Aviso importante Logicbus" class="video">
+                </a>
+            </div>
+        </div>
+    </div>
+    FIN POP-UP BANNER -->
+
+    <div class="agenda-trigger" onclick="openSecureAgenda()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+        <span>Agendar cita</span>
+    </div>
 
     <div class="agenda-overlay" id="loaderOverlay">
         <div style="text-align: center;">
@@ -225,6 +237,7 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
             <div style="letter-spacing: 3px; font-size: 12px; font-weight: 300;">CONECTANDO CON ODOO...</div>
         </div>
     </div>
+
 
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K22WJ6N" height="0" width="0"
@@ -1112,6 +1125,67 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
                 width: 20%;
             }
         }
+        /* Fondo oscuro que cubre toda la pantalla */
+    .popup-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.75);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 99999; /* Por encima del menú y botones flotantes */
+        padding: 20px;
+    }
+
+    /* Caja que contiene la imagen */
+    .popup-box {
+        position: relative;
+        width: 70%;
+        max-width: 455px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        background-color: #ffffff;
+    }
+
+    /* Asegura que el contenedor interno no herede alturas fijas */
+    .popup-box .card-video {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+    }
+
+    /* Imagen completa sin recortes */
+    .popup-box .video {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Botón de cerrar (X) */
+    .popup-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: rgba(0, 0, 0, 0.7);
+        color: #ffffff;
+        border: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        font-size: 24px;
+        line-height: 1;
+        cursor: pointer;
+        z-index: 10;
+        transition: background 0.2s ease;
+    }
+
+    .popup-close:hover {
+        background: #ef7b10; /* Naranja Logicbus */
+    }
     </style>
     <section>
         <div class="py-5" align="center">
@@ -1687,8 +1761,9 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
         </div>
         <!--.popup-header-->
         <div class="popup-content">
-            <a href="#" target="_blank" class=""><img src="images/popup/Aviso.png" height="100%" alt="Aviso"
-                    title="Aviso"></a>
+            <a href="#" target="_blank" class="">    
+                <img src="./images/banner/Precaucion.png" height="100%" alt="Aviso" title="Aviso">
+            </a>
         </div>
         <!--.popup-content-->
     </div>
@@ -1797,6 +1872,34 @@ $actual_link = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['PHP_SELF'];
     <!--End of Tawk.to Script-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js" type="text/javascript">
     </script>
+    <script type="text/javascript" src="libreria/marcas_carousel/scripts.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const popup = document.getElementById("bannerPopup");
+        const closeBtn = document.getElementById("closePopup");
+
+        if (!popup || !closeBtn) return;
+
+        // Cerrar al hacer clic en la X
+        closeBtn.addEventListener("click", function () {
+            popup.style.display = "none";
+        });
+
+        // Cerrar al hacer clic fuera de la caja (en el fondo oscuro)
+        popup.addEventListener("click", function (e) {
+            if (e.target === popup) {
+                popup.style.display = "none";
+            }
+        });
+
+        // Cerrar con la tecla Escape
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                popup.style.display = "none";
+            }
+        });
+    });
+</script>
 </body>
 <?php echo $var_footer; ?>
 
